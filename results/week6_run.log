@@ -1,0 +1,16 @@
+>>> held-out 512x512x512: 14 runs on 5 workers
+  done vl_vl16_mc64_nc64_kc32             Breuse=  64.0kB L1D_miss=0.639 IPC=0.78 (153.6s)
+  done vl_vl8_mc64_nc64_kc32              Breuse=  64.0kB L1D_miss=0.470 IPC=1.32 (161.0s)
+  done tilecliff_vl4_mc64_nc64_kc32       Breuse=  64.0kB L1D_miss=0.304 IPC=1.73 (181.1s)
+  done vl_vl2_mc64_nc64_kc32              Breuse=  64.0kB L1D_miss=0.275 IPC=2.23 (236.3s)
+  done tilecliff_vl4_mc64_nc64_kc48       Breuse=  96.0kB L1D_miss=0.297 IPC=1.94 (165.7s)
+  done tilecliff_vl4_mc64_nc64_kc16       Breuse=  32.0kB L1D_miss=0.278 IPC=1.21 (182.0s)
+  done vl_vl1_mc64_nc64_kc32              Breuse=  64.0kB L1D_miss=0.261 IPC=2.60 (345.4s)
+  done tilecliff_vl4_mc64_nc64_kc64       Breuse= 128.0kB L1D_miss=0.295 IPC=2.09 (164.4s)
+  done tilecliff_vl4_mc64_nc64_kc96       Breuse= 192.0kB L1D_miss=0.291 IPC=2.21 (165.8s)
+  done tilecliff_vl16_mc64_nc64_kc128     Breuse= 256.0kB L1D_miss=0.575 IPC=0.41 (155.1s)
+  done unseen_vl4_mc64_nc96_kc96          Breuse= 192.0kB L1D_miss=0.279 IPC=2.20 (163.0s)
+  done unseen_vl4_mc64_nc192_kc48         Breuse=  96.0kB L1D_miss=0.264 IPC=1.95 (165.2s)
+  done tilecliff_vl4_mc64_nc64_kc128      Breuse= 256.0kB L1D_miss=0.259 IPC=0.81 (188.9s)
+  done unseen_vl4_mc64_nc128_kc96         Breuse= 192.0kB L1D_miss=0.263 IPC=2.22 (151.6s)
+>>> wrote results/heldout.csv (14 rows) in 554s
